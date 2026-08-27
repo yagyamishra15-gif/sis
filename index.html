@@ -1,0 +1,3950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Sister 💖 | Happy Raksha Bandhan</title>
+
+<meta name="theme-color" content="#ff6b9d">
+
+<style>
+
+/* =========================================================
+   RAKSHA BANDHAN — ULTIMATE SISTER WEBSITE
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+
+
+/* =========================
+   GLOBAL
+   ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Baloo 2',cursive;
+    background:#fff7fb;
+    color:#392235;
+    overflow-x:hidden;
+}
+
+button{
+    font-family:inherit;
+}
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#fff0f7;
+}
+
+::-webkit-scrollbar-thumb{
+    background:linear-gradient(#ff78a9,#b36bff);
+    border-radius:20px;
+}
+
+
+/* =========================
+   LOADING SCREEN
+   ========================= */
+
+#loader{
+    position:fixed;
+    inset:0;
+    background:
+        radial-gradient(circle at 20% 20%,#ffd5e5,transparent 30%),
+        radial-gradient(circle at 80% 80%,#e3d3ff,transparent 30%),
+        #fff8fc;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+
+    z-index:99999;
+
+    transition:opacity .8s ease,visibility .8s ease;
+}
+
+#loader.hidden{
+    opacity:0;
+    visibility:hidden;
+}
+
+.loader-rakhi{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:12px dotted #ff5e91;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    animation:spin 2s linear infinite;
+}
+
+.loader-rakhi::after{
+    content:"🪷";
+    font-size:45px;
+    animation:counterSpin 2s linear infinite;
+}
+
+.loader-text{
+    margin-top:20px;
+    font-size:25px;
+    font-weight:700;
+}
+
+@keyframes spin{
+    to{transform:rotate(360deg)}
+}
+
+@keyframes counterSpin{
+    to{transform:rotate(-360deg)}
+}
+
+
+/* =========================
+   FLOATING BACKGROUND
+   ========================= */
+
+#particles{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:1;
+    overflow:hidden;
+}
+
+.particle{
+    position:absolute;
+    bottom:-50px;
+    animation:floatUp linear infinite;
+    opacity:.75;
+}
+
+@keyframes floatUp{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+
+    10%{
+        opacity:.8;
+    }
+
+    90%{
+        opacity:.7;
+    }
+
+    100%{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+
+/* =========================
+   NAVBAR
+   ========================= */
+
+.navbar{
+    position:fixed;
+    top:15px;
+    left:50%;
+    transform:translateX(-50%);
+
+    width:min(1100px,92%);
+
+    padding:12px 20px;
+
+    background:rgba(255,255,255,.78);
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.8);
+
+    box-shadow:0 15px 40px rgba(154,62,111,.12);
+
+    border-radius:30px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    z-index:500;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:800;
+
+    background:linear-gradient(90deg,#ff4f88,#9a5bff);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.nav-links{
+    display:flex;
+    gap:8px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#633e55;
+    padding:8px 13px;
+    border-radius:20px;
+    transition:.3s;
+    font-weight:600;
+}
+
+.nav-links a:hover{
+    background:#ffe2ed;
+    color:#e33d78;
+}
+
+.nav-menu{
+    display:none;
+    border:0;
+    background:none;
+    font-size:25px;
+}
+
+
+/* =========================
+   HERO
+   ========================= */
+
+.hero{
+    min-height:100vh;
+
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:120px 20px 80px;
+
+    overflow:hidden;
+
+    background:
+        radial-gradient(circle at 15% 20%,rgba(255,174,205,.45),transparent 30%),
+        radial-gradient(circle at 85% 20%,rgba(197,163,255,.4),transparent 30%),
+        radial-gradient(circle at 50% 100%,rgba(255,219,160,.4),transparent 35%),
+        linear-gradient(135deg,#fff7fb,#fff9f1);
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:500px;
+    height:500px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.35);
+    filter:blur(5px);
+
+    top:-250px;
+    left:-200px;
+}
+
+.hero-content{
+    position:relative;
+    z-index:10;
+    text-align:center;
+    max-width:900px;
+}
+
+.small-badge{
+    display:inline-block;
+
+    background:rgba(255,255,255,.75);
+    border:1px solid #ffd2e2;
+
+    padding:9px 20px;
+    border-radius:30px;
+
+    color:#d84276;
+    font-weight:700;
+
+    box-shadow:0 8px 30px rgba(205,70,125,.1);
+
+    animation:fadeDown 1s ease;
+}
+
+.hero h1{
+    margin-top:25px;
+
+    font-family:'Playfair Display',serif;
+
+    font-size:clamp(48px,8vw,100px);
+
+    line-height:.95;
+
+    background:linear-gradient(
+        90deg,
+        #ff4d89,
+        #ff8e72,
+        #a45eff,
+        #ff4d89
+    );
+
+    background-size:300%;
+
+    -webkit-background-clip:text;
+    color:transparent;
+
+    animation:gradientMove 5s linear infinite;
+}
+
+@keyframes gradientMove{
+    to{
+        background-position:300%;
+    }
+}
+
+.hero-subtitle{
+    margin-top:25px;
+    font-size:clamp(18px,3vw,25px);
+    color:#795268;
+}
+
+.hero-subtitle span{
+    color:#e8457d;
+    font-weight:800;
+}
+
+.hero-buttons{
+    margin-top:35px;
+
+    display:flex;
+    gap:15px;
+
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.btn{
+    border:none;
+    cursor:pointer;
+
+    padding:14px 25px;
+
+    border-radius:30px;
+
+    font-size:17px;
+    font-weight:700;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(180,70,120,.16);
+}
+
+.btn-primary{
+    color:white;
+
+    background:linear-gradient(
+        135deg,
+        #ff4f89,
+        #a55bff
+    );
+}
+
+.btn-secondary{
+    background:white;
+    color:#b24770;
+    border:1px solid #ffd3e2;
+}
+
+.btn:hover{
+    transform:translateY(-4px) scale(1.03);
+}
+
+.btn:active{
+    transform:scale(.96);
+}
+
+
+/* =========================
+   HERO CHARACTERS
+   ========================= */
+
+.character-stage{
+    position:absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:250px;
+
+    pointer-events:none;
+}
+
+
+/* CAT */
+
+.cat{
+    position:absolute;
+    left:7%;
+    bottom:15px;
+
+    width:120px;
+    height:110px;
+
+    animation:catBounce 2.5s ease-in-out infinite;
+}
+
+.cat-body{
+    position:absolute;
+
+    width:75px;
+    height:65px;
+
+    background:#ffb6c8;
+
+    border-radius:50% 50% 45% 45%;
+
+    left:22px;
+    bottom:0;
+
+    border:3px solid #8b5570;
+}
+
+.cat-head{
+    position:absolute;
+
+    width:85px;
+    height:75px;
+
+    background:#ffc5d4;
+
+    border-radius:50%;
+
+    left:17px;
+    top:5px;
+
+    border:3px solid #8b5570;
+}
+
+.ear{
+    position:absolute;
+
+    width:32px;
+    height:35px;
+
+    background:#ffc5d4;
+
+    top:-16px;
+
+    transform:rotate(45deg);
+
+    border:3px solid #8b5570;
+}
+
+.ear.left{
+    left:7px;
+}
+
+.ear.right{
+    right:7px;
+}
+
+.eye{
+    position:absolute;
+
+    width:9px;
+    height:13px;
+
+    background:#392235;
+
+    border-radius:50%;
+
+    top:32px;
+}
+
+.eye.left{
+    left:24px;
+}
+
+.eye.right{
+    right:24px;
+}
+
+.nose{
+    position:absolute;
+    left:39px;
+    top:48px;
+
+    width:8px;
+    height:6px;
+
+    background:#e75e83;
+
+    border-radius:50%;
+}
+
+.cat-mouth{
+    position:absolute;
+
+    width:20px;
+    height:10px;
+
+    border-bottom:3px solid #8b5570;
+
+    border-radius:50%;
+
+    left:33px;
+    top:50px;
+}
+
+.whisker{
+    position:absolute;
+
+    width:30px;
+    height:1px;
+
+    background:#8b5570;
+}
+
+.w1{
+    left:-20px;
+    top:48px;
+    transform:rotate(8deg);
+}
+
+.w2{
+    left:-20px;
+    top:57px;
+    transform:rotate(-8deg);
+}
+
+.w3{
+    right:-20px;
+    top:48px;
+    transform:rotate(-8deg);
+}
+
+.w4{
+    right:-20px;
+    top:57px;
+    transform:rotate(8deg);
+}
+
+.tail{
+    position:absolute;
+
+    width:65px;
+    height:65px;
+
+    border:10px solid #ffb6c8;
+    border-left:0;
+    border-bottom:0;
+
+    border-radius:50%;
+
+    right:-25px;
+    bottom:15px;
+
+    transform:rotate(20deg);
+}
+
+@keyframes catBounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+
+/* CARTOON KID */
+
+.kid{
+    position:absolute;
+
+    right:8%;
+    bottom:5px;
+
+    width:125px;
+    height:180px;
+
+    animation:kidFloat 3s ease-in-out infinite;
+}
+
+.kid-head{
+    position:absolute;
+
+    width:75px;
+    height:75px;
+
+    border-radius:50%;
+
+    background:#f3b27e;
+
+    left:25px;
+    top:5px;
+
+    border:3px solid #633f42;
+}
+
+.kid-hair{
+    position:absolute;
+
+    width:85px;
+    height:45px;
+
+    background:#3c2b31;
+
+    border-radius:60% 60% 30% 30%;
+
+    left:20px;
+    top:-5px;
+}
+
+.kid-eye{
+    position:absolute;
+
+    width:9px;
+    height:12px;
+
+    background:#33252b;
+
+    border-radius:50%;
+
+    top:38px;
+}
+
+.kid-eye.one{
+    left:23px;
+}
+
+.kid-eye.two{
+    right:23px;
+}
+
+.kid-smile{
+    position:absolute;
+
+    left:29px;
+    top:52px;
+
+    width:18px;
+    height:8px;
+
+    border-bottom:3px solid #7e3949;
+    border-radius:50%;
+}
+
+.kid-body{
+    position:absolute;
+
+    left:32px;
+    top:75px;
+
+    width:65px;
+    height:80px;
+
+    border-radius:25px 25px 10px 10px;
+
+    background:linear-gradient(135deg,#5f8cff,#8f62ff);
+}
+
+.kid-arm{
+    position:absolute;
+
+    width:20px;
+    height:65px;
+
+    background:#f3b27e;
+
+    border-radius:20px;
+
+    top:82px;
+}
+
+.kid-arm.left{
+    left:17px;
+    transform:rotate(20deg);
+}
+
+.kid-arm.right{
+    right:17px;
+    transform:rotate(-20deg);
+}
+
+.kid-leg{
+    position:absolute;
+
+    width:20px;
+    height:50px;
+
+    background:#34395b;
+
+    top:145px;
+
+    border-radius:20px;
+}
+
+.kid-leg.left{
+    left:38px;
+}
+
+.kid-leg.right{
+    right:38px;
+}
+
+@keyframes kidFloat{
+    0%,100%{
+        transform:translateY(0) rotate(-2deg);
+    }
+
+    50%{
+        transform:translateY(-12px) rotate(2deg);
+    }
+}
+
+
+/* =========================
+   SECTION
+   ========================= */
+
+section{
+    position:relative;
+    z-index:5;
+
+    padding:100px 20px;
+}
+
+.section-container{
+    width:min(1100px,100%);
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+
+    font-family:'Playfair Display',serif;
+
+    font-size:clamp(35px,5vw,55px);
+
+    color:#65374f;
+}
+
+.section-title span{
+    color:#ec4c82;
+}
+
+.section-subtitle{
+    text-align:center;
+
+    margin:15px auto 45px;
+
+    max-width:650px;
+
+    color:#8a647b;
+
+    font-size:18px;
+}
+
+
+/* =========================
+   RAKHI SECTION
+   ========================= */
+
+.rakhi-section{
+    background:
+        radial-gradient(circle at 10% 20%,#ffe3ef,transparent 30%),
+        radial-gradient(circle at 90% 80%,#eadcff,transparent 30%),
+        #fff;
+}
+
+.rakhi-card{
+    background:rgba(255,255,255,.85);
+
+    border:1px solid #f6dce8;
+
+    border-radius:35px;
+
+    padding:45px;
+
+    box-shadow:0 25px 80px rgba(154,68,113,.1);
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.rakhi-visual{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:330px;
+}
+
+.big-rakhi{
+    width:230px;
+    height:230px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(circle,
+            #fff 0 8%,
+            #ffcb55 9% 18%,
+            #ff5e8d 19% 30%,
+            #b267ff 31% 45%,
+            #ff7eaa 46% 60%,
+            transparent 61%
+        );
+
+    border:12px solid #f7d7a5;
+
+    box-shadow:
+        0 0 0 10px #fff3d5,
+        0 20px 50px rgba(183,87,124,.2);
+
+    animation:rakhiPulse 3s ease-in-out infinite;
+}
+
+@keyframes rakhiPulse{
+    0%,100%{
+        transform:scale(1) rotate(0);
+    }
+
+    50%{
+        transform:scale(1.06) rotate(5deg);
+    }
+}
+
+.rakhi-message h3{
+    font-size:32px;
+    color:#dc4c7b;
+    margin-bottom:15px;
+}
+
+.rakhi-message p{
+    font-size:18px;
+    line-height:1.8;
+    color:#765769;
+}
+
+.signature{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:800;
+    color:#8e52bd;
+}
+
+
+/* =========================
+   PHOTO GALLERY
+   ========================= */
+
+.gallery{
+    display:grid;
+
+    grid-template-columns:
+        repeat(12,1fr);
+
+    gap:18px;
+}
+
+.photo-card{
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+    min-height:250px;
+
+    background:
+        linear-gradient(135deg,#ffdce9,#e9d9ff);
+
+    box-shadow:0 15px 40px rgba(113,54,92,.12);
+
+    cursor:pointer;
+
+    transition:.4s;
+}
+
+.photo-card:nth-child(1){
+    grid-column:span 7;
+}
+
+.photo-card:nth-child(2){
+    grid-column:span 5;
+}
+
+.photo-card:nth-child(3){
+    grid-column:span 4;
+}
+
+.photo-card:nth-child(4){
+    grid-column:span 4;
+}
+
+.photo-card:nth-child(5){
+    grid-column:span 4;
+}
+
+.photo-card:hover{
+    transform:translateY(-8px) scale(1.015);
+}
+
+.photo-card img{
+    width:100%;
+    height:100%;
+
+    min-height:250px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.5s;
+}
+
+.photo-card:hover img{
+    transform:scale(1.08);
+}
+
+.photo-overlay{
+    position:absolute;
+
+    left:0;
+    right:0;
+    bottom:0;
+
+    padding:40px 20px 18px;
+
+    background:
+        linear-gradient(
+            transparent,
+            rgba(38,20,31,.7)
+        );
+
+    color:white;
+}
+
+.photo-overlay h3{
+    font-size:20px;
+}
+
+
+/* =========================
+   MEMORY TIMELINE
+   ========================= */
+
+.timeline{
+    position:relative;
+
+    max-width:850px;
+
+    margin:50px auto 0;
+}
+
+.timeline::before{
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    bottom:0;
+
+    left:50%;
+
+    width:4px;
+
+    background:linear-gradient(
+        #ff80a9,
+        #a66aff,
+        #ffc35c
+    );
+
+    transform:translateX(-50%);
+
+    border-radius:10px;
+}
+
+.memory{
+    width:50%;
+
+    padding:20px 40px;
+
+    position:relative;
+}
+
+.memory:nth-child(odd){
+    left:0;
+    text-align:right;
+}
+
+.memory:nth-child(even){
+    left:50%;
+}
+
+.memory-dot{
+    position:absolute;
+
+    width:18px;
+    height:18px;
+
+    border-radius:50%;
+
+    background:#ff6395;
+
+    border:5px solid white;
+
+    box-shadow:0 0 0 4px #ffd0df;
+
+    top:35px;
+}
+
+.memory:nth-child(odd) .memory-dot{
+    right:-9px;
+}
+
+.memory:nth-child(even) .memory-dot{
+    left:-9px;
+}
+
+.memory-box{
+    background:white;
+
+    padding:22px;
+
+    border-radius:22px;
+
+    box-shadow:0 15px 40px rgba(115,59,93,.1);
+
+    border:1px solid #f5dce7;
+
+    transition:.3s;
+}
+
+.memory-box:hover{
+    transform:scale(1.03);
+}
+
+.memory-year{
+    color:#ed5d8a;
+    font-weight:800;
+}
+
+
+/* =========================
+   REASONS CARDS
+   ========================= */
+
+.reasons-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:20px;
+}
+
+.reason{
+    padding:30px;
+
+    background:white;
+
+    border-radius:28px;
+
+    border:1px solid #f3dce7;
+
+    box-shadow:0 15px 45px rgba(116,60,91,.08);
+
+    transition:.35s;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.reason::after{
+    content:"";
+
+    position:absolute;
+
+    width:100px;
+    height:100px;
+
+    background:#ffe0eb;
+
+    border-radius:50%;
+
+    right:-35px;
+    top:-35px;
+
+    opacity:.5;
+}
+
+.reason:hover{
+    transform:translateY(-10px) rotate(1deg);
+}
+
+.reason-icon{
+    font-size:45px;
+    margin-bottom:15px;
+}
+
+.reason h3{
+    font-size:23px;
+    margin-bottom:10px;
+}
+
+.reason p{
+    color:#806276;
+    line-height:1.7;
+}
+
+
+/* =========================
+   QUIZ
+   ========================= */
+
+.quiz-card{
+    max-width:750px;
+    margin:auto;
+
+    background:white;
+
+    border-radius:35px;
+
+    padding:40px;
+
+    box-shadow:0 25px 70px rgba(120,54,93,.1);
+
+    border:1px solid #f2dce8;
+}
+
+.progress{
+    width:100%;
+    height:10px;
+
+    background:#f5e7ef;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    margin-bottom:30px;
+}
+
+.progress-bar{
+    height:100%;
+    width:0%;
+
+    background:linear-gradient(
+        90deg,
+        #ff5e92,
+        #a75eff
+    );
+
+    transition:.5s;
+}
+
+.question-number{
+    color:#eb5b87;
+    font-weight:800;
+}
+
+.question{
+    font-size:28px;
+    margin:15px 0 25px;
+}
+
+.options{
+    display:grid;
+    gap:12px;
+}
+
+.option{
+    padding:15px 20px;
+
+    border-radius:18px;
+
+    border:2px solid #f0dce7;
+
+    background:#fffafd;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    text-align:left;
+
+    transition:.25s;
+}
+
+.option:hover{
+    border-color:#ed78a0;
+    background:#fff0f6;
+    transform:translateX(5px);
+}
+
+.option.correct{
+    border-color:#5dc78b;
+    background:#eafff1;
+}
+
+.option.wrong{
+    border-color:#e87676;
+    background:#fff0f0;
+}
+
+.quiz-result{
+    display:none;
+    text-align:center;
+}
+
+.quiz-result.show{
+    display:block;
+}
+
+.score-circle{
+    width:150px;
+    height:150px;
+
+    margin:20px auto;
+
+    border-radius:50%;
+
+    background:
+        conic-gradient(
+            #ff6595,
+            #a661ff,
+            #ff6595
+        );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.score-inner{
+    width:120px;
+    height:120px;
+
+    background:white;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:35px;
+    font-weight:800;
+}
+
+
+/* =========================
+   GIFT
+   ========================= */
+
+.gift-area{
+    text-align:center;
+}
+
+.gift-box{
+    position:relative;
+
+    width:180px;
+    height:140px;
+
+    margin:80px auto 30px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.gift-box:hover{
+    transform:translateY(-10px);
+}
+
+.gift-body{
+    position:absolute;
+
+    width:180px;
+    height:115px;
+
+    bottom:0;
+
+    border-radius:10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff6d9b 0 42%,
+            #ffd56d 42% 58%,
+            #ff6d9b 58%
+        );
+
+    box-shadow:0 20px 40px rgba(130,55,92,.2);
+}
+
+.gift-lid{
+    position:absolute;
+
+    width:200px;
+    height:40px;
+
+    left:-10px;
+    top:5px;
+
+    border-radius:10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff5d91 0 43%,
+            #ffd56d 43% 57%,
+            #ff5d91 57%
+        );
+
+    transition:.8s;
+
+    z-index:2;
+}
+
+.gift-bow{
+    position:absolute;
+
+    top:-30px;
+    left:65px;
+
+    z-index:3;
+}
+
+.bow{
+    width:50px;
+    height:40px;
+
+    background:#ff6594;
+
+    border-radius:50% 10% 50% 10%;
+
+    position:absolute;
+}
+
+.bow.one{
+    transform:rotate(30deg);
+    left:-35px;
+}
+
+.bow.two{
+    transform:rotate(-30deg);
+    left:35px;
+}
+
+.bow-center{
+    position:absolute;
+
+    width:25px;
+    height:25px;
+
+    background:#ffd567;
+
+    border-radius:50%;
+
+    left:12px;
+    top:8px;
+}
+
+.gift-box.open .gift-lid{
+    transform:
+        translateY(-80px)
+        rotate(-10deg);
+}
+
+.gift-message{
+    max-width:650px;
+    margin:auto;
+
+    display:none;
+
+    padding:35px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f7,
+            #f4ecff
+        );
+
+    border-radius:30px;
+
+    border:1px solid #f2d6e5;
+
+    animation:popIn .7s ease;
+}
+
+.gift-message.show{
+    display:block;
+}
+
+.gift-message h2{
+    font-family:'Playfair Display',serif;
+    color:#df4e82;
+    margin-bottom:15px;
+}
+
+.gift-message p{
+    font-size:19px;
+    line-height:1.8;
+    color:#76586a;
+}
+
+@keyframes popIn{
+    from{
+        opacity:0;
+        transform:scale(.7);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+
+/* =========================
+   SECRET LETTER
+   ========================= */
+
+.letter-wrap{
+    display:flex;
+    justify-content:center;
+}
+
+.envelope{
+    width:min(700px,95%);
+
+    cursor:pointer;
+
+    position:relative;
+}
+
+.envelope-top{
+    background:#f3b4ca;
+
+    height:170px;
+
+    clip-path:polygon(
+        0 0,
+        50% 65%,
+        100% 0
+    );
+
+    position:absolute;
+
+    width:100%;
+
+    top:0;
+
+    z-index:3;
+
+    transition:.8s;
+}
+
+.envelope-body{
+    background:#ffdce8;
+
+    min-height:330px;
+
+    border-radius:15px;
+
+    padding:70px 35px 35px;
+
+    box-shadow:0 25px 60px rgba(118,53,91,.15);
+
+    text-align:center;
+}
+
+.letter{
+    background:#fffdf8;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:0 10px 30px rgba(90,50,30,.08);
+
+    transition:.8s;
+
+    max-height:110px;
+
+    overflow:hidden;
+}
+
+.envelope.open .envelope-top{
+    transform:rotateX(180deg);
+    opacity:0;
+}
+
+.envelope.open .letter{
+    max-height:800px;
+    transform:translateY(-20px);
+}
+
+.letter h3{
+    font-family:'Playfair Display',serif;
+
+    color:#d94c7b;
+
+    font-size:30px;
+
+    margin-bottom:20px;
+}
+
+.letter p{
+    line-height:1.9;
+    color:#73596a;
+    font-size:18px;
+}
+
+
+/* =========================
+   FINAL SECTION
+   ========================= */
+
+.final{
+    min-height:90vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    background:
+        radial-gradient(circle at 50% 40%,#ffe2ed,transparent 35%),
+        linear-gradient(
+            135deg,
+            #fff8fc,
+            #f7f1ff
+        );
+}
+
+.final-content{
+    max-width:850px;
+}
+
+.final h2{
+    font-family:'Playfair Display',serif;
+
+    font-size:clamp(42px,7vw,80px);
+
+    background:linear-gradient(
+        90deg,
+        #ef4e86,
+        #9c5eff
+    );
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+}
+
+.final p{
+    margin-top:20px;
+
+    font-size:21px;
+
+    line-height:1.8;
+
+    color:#76596b;
+}
+
+.final-sign{
+    margin-top:35px;
+
+    font-size:25px;
+
+    font-weight:800;
+
+    color:#d8497c;
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer{
+    text-align:center;
+
+    padding:30px 20px;
+
+    background:#fff0f7;
+
+    color:#8d667c;
+}
+
+footer strong{
+    color:#d9487b;
+}
+
+
+/* =========================
+   MODAL
+   ========================= */
+
+.modal{
+    position:fixed;
+
+    inset:0;
+
+    background:rgba(40,20,34,.7);
+
+    backdrop-filter:blur(8px);
+
+    display:none;
+
+    align-items:center;
+    justify-content:center;
+
+    z-index:9000;
+
+    padding:20px;
+}
+
+.modal.show{
+    display:flex;
+}
+
+.modal-box{
+    background:white;
+
+    border-radius:30px;
+
+    padding:25px;
+
+    max-width:800px;
+    width:100%;
+
+    max-height:90vh;
+
+    position:relative;
+}
+
+.modal-box img{
+    width:100%;
+    max-height:70vh;
+
+    object-fit:contain;
+
+    border-radius:20px;
+}
+
+.close-modal{
+    position:absolute;
+
+    right:15px;
+    top:15px;
+
+    width:40px;
+    height:40px;
+
+    border-radius:50%;
+
+    border:0;
+
+    background:white;
+
+    font-size:25px;
+
+    cursor:pointer;
+
+    z-index:3;
+}
+
+
+/* =========================
+   TOAST
+   ========================= */
+
+.toast{
+    position:fixed;
+
+    bottom:25px;
+    left:50%;
+
+    transform:
+        translate(-50%,120px);
+
+    background:#392235;
+
+    color:white;
+
+    padding:14px 22px;
+
+    border-radius:30px;
+
+    z-index:9999;
+
+    transition:.5s;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+
+.toast.show{
+    transform:translate(-50%,0);
+}
+
+
+/* =========================
+   CONFETTI
+   ========================= */
+
+.confetti{
+    position:fixed;
+
+    width:10px;
+    height:15px;
+
+    top:-20px;
+
+    z-index:99999;
+
+    animation:confettiFall linear forwards;
+}
+
+@keyframes confettiFall{
+    to{
+        transform:
+            translateY(110vh)
+            rotate(720deg);
+        opacity:0;
+    }
+}
+
+
+/* =========================
+   SCROLL REVEAL
+   ========================= */
+
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s ease;
+}
+
+.reveal.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+
+/* =========================
+   MUSIC BUTTON
+   ========================= */
+
+.music-btn{
+    position:fixed;
+
+    right:20px;
+    bottom:20px;
+
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff5e93,
+            #9e5fff
+        );
+
+    color:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    z-index:800;
+
+    box-shadow:0 10px 30px rgba(150,70,130,.3);
+
+    transition:.3s;
+}
+
+.music-btn:hover{
+    transform:scale(1.1) rotate(10deg);
+}
+
+.music-btn.playing{
+    animation:musicPulse 1s infinite;
+}
+
+@keyframes musicPulse{
+    50%{
+        box-shadow:
+            0 0 0 12px rgba(255,100,150,.15),
+            0 10px 30px rgba(150,70,130,.3);
+    }
+}
+
+
+/* =========================
+   HEART CURSOR TRAIL
+   ========================= */
+
+.cursor-heart{
+    position:fixed;
+
+    pointer-events:none;
+
+    font-size:15px;
+
+    z-index:99998;
+
+    animation:heartTrail 1s ease forwards;
+}
+
+@keyframes heartTrail{
+    0%{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+
+    100%{
+        opacity:0;
+        transform:translateY(-40px) scale(1.8);
+    }
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media(max-width:800px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .nav-menu{
+        display:block;
+    }
+
+    .rakhi-card{
+        grid-template-columns:1fr;
+        padding:25px;
+    }
+
+    .reasons-grid{
+        grid-template-columns:1fr;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .photo-card,
+    .photo-card:nth-child(1),
+    .photo-card:nth-child(2),
+    .photo-card:nth-child(3),
+    .photo-card:nth-child(4),
+    .photo-card:nth-child(5){
+        grid-column:span 1;
+    }
+
+    .timeline::before{
+        left:10px;
+    }
+
+    .memory,
+    .memory:nth-child(even),
+    .memory:nth-child(odd){
+        width:100%;
+        left:0;
+        text-align:left;
+        padding-left:40px;
+        padding-right:0;
+    }
+
+    .memory-dot,
+    .memory:nth-child(odd) .memory-dot,
+    .memory:nth-child(even) .memory-dot{
+        left:1px;
+        right:auto;
+    }
+
+    .cat{
+        left:-20px;
+        transform:scale(.75);
+    }
+
+    .kid{
+        right:-20px;
+        transform:scale(.75);
+    }
+
+    .hero{
+        padding-bottom:180px;
+    }
+}
+
+@media(max-width:500px){
+
+    section{
+        padding:75px 15px;
+    }
+
+    .hero h1{
+        font-size:50px;
+    }
+
+    .big-rakhi{
+        width:180px;
+        height:180px;
+    }
+
+    .quiz-card{
+        padding:25px 18px;
+    }
+
+    .question{
+        font-size:23px;
+    }
+
+    .letter{
+        padding:22px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- ======================================================
+     LOADER
+     ====================================================== -->
+
+<div id="loader">
+
+    <div class="loader-rakhi"></div>
+
+    <div class="loader-text">
+        Making something special for you... 💖
+    </div>
+
+</div>
+
+
+<!-- ======================================================
+     BACKGROUND PARTICLES
+     ====================================================== -->
+
+<div id="particles"></div>
+
+
+<!-- ======================================================
+     NAVBAR
+     ====================================================== -->
+
+<nav class="navbar">
+
+    <div class="logo">
+        🪷 For My Sis
+    </div>
+
+    <div class="nav-links">
+
+        <a href="#home">Home</a>
+
+        <a href="#rakhi">Rakhi</a>
+
+        <a href="#memories">Memories</a>
+
+        <a href="#gallery">Photos</a>
+
+        <a href="#quiz">Quiz</a>
+
+        <a href="#letter">Letter</a>
+
+    </div>
+
+    <button
+        class="nav-menu"
+        onclick="mobileNav()">
+        ☰
+    </button>
+
+</nav>
+
+
+<!-- ======================================================
+     HERO
+     ====================================================== -->
+
+<header class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="small-badge">
+            🪷 A little website made with a LOT of love 🪷
+        </div>
+
+        <h1>
+            Happy<br>
+            Raksha Bandhan
+        </h1>
+
+        <p class="hero-subtitle">
+
+            To the girl who is not just my sister...
+
+            <br>
+
+            but also my
+            <span>forever teammate</span>,
+            <span>annoying partner</span>
+            &amp;
+            <span>favorite human</span>. 💖
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <button
+                class="btn btn-primary"
+                onclick="startExperience()">
+
+                ✨ Start The Surprise
+
+            </button>
+
+            <button
+                class="btn btn-secondary"
+                onclick="document.getElementById('gallery').scrollIntoView()">
+
+                📸 Our Memories
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- CHARACTERS -->
+
+    <div class="character-stage">
+
+
+        <!-- CAT -->
+
+        <div class="cat">
+
+            <div class="cat-head">
+
+                <div class="ear left"></div>
+                <div class="ear right"></div>
+
+                <div class="eye left"></div>
+                <div class="eye right"></div>
+
+                <div class="nose"></div>
+
+                <div class="cat-mouth"></div>
+
+                <div class="whisker w1"></div>
+                <div class="whisker w2"></div>
+                <div class="whisker w3"></div>
+                <div class="whisker w4"></div>
+
+            </div>
+
+            <div class="cat-body"></div>
+
+            <div class="tail"></div>
+
+        </div>
+
+
+        <!-- CARTOON KID -->
+
+        <div class="kid">
+
+            <div class="kid-head">
+
+                <div class="kid-hair"></div>
+
+                <div class="kid-eye one"></div>
+                <div class="kid-eye two"></div>
+
+                <div class="kid-smile"></div>
+
+            </div>
+
+            <div class="kid-body"></div>
+
+            <div class="kid-arm left"></div>
+            <div class="kid-arm right"></div>
+
+            <div class="kid-leg left"></div>
+            <div class="kid-leg right"></div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ======================================================
+     RAKHI
+     ====================================================== -->
+
+<section class="rakhi-section" id="rakhi">
+
+    <div class="section-container">
+
+        <div class="reveal">
+
+            <h2 class="section-title">
+                A Rakhi For My
+                <span>Favorite Sis</span> 🪷
+            </h2>
+
+            <p class="section-subtitle">
+                A tiny digital version of the thread that represents
+                a bond way bigger than anything a website could explain.
+            </p>
+
+        </div>
+
+
+        <div class="rakhi-card reveal">
+
+            <div class="rakhi-visual">
+
+                <div class="big-rakhi"></div>
+
+            </div>
+
+
+            <div class="rakhi-message">
+
+                <h3>
+                    This one's for you. 💖
+                </h3>
+
+                <p>
+
+                    A rakhi isn't just a thread.
+
+                    <br><br>
+
+                    It's every childhood argument,
+                    every secret,
+                    every laugh,
+                    every “MUMMMM SHE DID IT AGAIN!”,
+                    every time we had each other's backs...
+
+                    <br><br>
+
+                    And somehow, after all of that...
+
+                    <strong>
+                        we're still here. 😂❤️
+                    </strong>
+
+                </p>
+
+                <div class="signature">
+
+                    — Your Brother, Yagya 🫶
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     PHOTO GALLERY
+     ====================================================== -->
+
+<section id="gallery">
+
+    <div class="section-container">
+
+        <div class="reveal">
+
+            <h2 class="section-title">
+                Our Little
+                <span>Memory Wall</span> 📸
+            </h2>
+
+            <p class="section-subtitle">
+                Some moments deserve their own little corner
+                of the internet.
+            </p>
+
+        </div>
+
+
+        <div class="gallery reveal">
+
+
+            <div
+                class="photo-card"
+                onclick="openPhoto('photos/sis1.jpg')">
+
+                <img
+                    src="photos/sis1.jpg"
+                    alt="Sister memory"
+                    onerror="this.src='https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1000&q=80'">
+
+                <div class="photo-overlay">
+
+                    <h3>
+                        🌸 The Main Character
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="photo-card"
+                onclick="openPhoto('photos/sis2.jpg')">
+
+                <img
+                    src="photos/sis2.jpg"
+                    alt="Sister memory"
+                    onerror="this.src='https://images.unsplash.com/photo-1496440737103-cd596325d314?auto=format&fit=crop&w=900&q=80'">
+
+                <div class="photo-overlay">
+
+                    <h3>
+                        ✨ Always Smiling
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="photo-card"
+                onclick="openPhoto('photos/sis3.jpg')">
+
+                <img
+                    src="photos/sis3.jpg"
+                    alt="Sister memory"
+                    onerror="this.src='https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=80'">
+
+                <div class="photo-overlay">
+
+                    <h3>
+                        💫 Good Times
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="photo-card"
+                onclick="openPhoto('photos/sis4.jpg')">
+
+                <img
+                    src="photos/sis4.jpg"
+                    alt="Sister memory"
+                    onerror="this.src='https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=800&q=80'">
+
+                <div class="photo-overlay">
+
+                    <h3>
+                        🥹 Core Memory
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="photo-card"
+                onclick="openPhoto('photos/childhood.jpg')">
+
+                <img
+                    src="photos/childhood.jpg"
+                    alt="Childhood memory"
+                    onerror="this.src='https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=800&q=80'">
+
+                <div class="photo-overlay">
+
+                    <h3>
+                        🧸 From Then To Now
+                    </h3>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     TIMELINE
+     ====================================================== -->
+
+<section id="memories">
+
+    <div class="section-container">
+
+        <div class="reveal">
+
+            <h2 class="section-title">
+                The
+                <span>Sister Timeline</span> 🕰️
+            </h2>
+
+            <p class="section-subtitle">
+                From random childhood chaos to having a sister
+                who somehow still puts up with me.
+            </p>
+
+        </div>
+
+
+        <div class="timeline">
+
+
+            <div class="memory reveal">
+
+                <div class="memory-dot"></div>
+
+                <div class="memory-box">
+
+                    <div class="memory-year">
+                        Chapter 01
+                    </div>
+
+                    <h3>
+                        The Tiny Era 🧸
+                    </h3>
+
+                    <p>
+                        Two siblings.
+                        Zero idea what was coming.
+                        Maximum chaos.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="memory reveal">
+
+                <div class="memory-dot"></div>
+
+                <div class="memory-box">
+
+                    <div class="memory-year">
+                        Chapter 02
+                    </div>
+
+                    <h3>
+                        The Fighting Era 😂
+                    </h3>
+
+                    <p>
+                        “Give it back!”
+                        “MUM!”
+                        “I DIDN'T DO IT!”
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="memory reveal">
+
+                <div class="memory-dot"></div>
+
+                <div class="memory-box">
+
+                    <div class="memory-year">
+                        Chapter 03
+                    </div>
+
+                    <h3>
+                        The Secret Era 🤫
+                    </h3>
+
+                    <p>
+                        Suddenly we became teammates
+                        whenever something needed to stay
+                        between us.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="memory reveal">
+
+                <div class="memory-dot"></div>
+
+                <div class="memory-box">
+
+                    <div class="memory-year">
+                        Chapter 04
+                    </div>
+
+                    <h3>
+                        The Forever Era 💖
+                    </h3>
+
+                    <p>
+                        No matter how much life changes,
+                        you're still my sister.
+                        Always.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     REASONS
+     ====================================================== -->
+
+<section class="rakhi-section">
+
+    <div class="section-container">
+
+        <div class="reveal">
+
+            <h2 class="section-title">
+                Why You're
+                <span>Awesome</span> 🌸
+            </h2>
+
+            <p class="section-subtitle">
+                An extremely scientifically accurate list.
+                Definitely not biased.
+            </p>
+
+        </div>
+
+
+        <div class="reasons-grid">
+
+
+            <div class="reason reveal">
+
+                <div class="reason-icon">
+                    🫶
+                </div>
+
+                <h3>
+                    You Always Care
+                </h3>
+
+                <p>
+                    Even when you pretend you don't,
+                    somehow you always notice when
+                    something is wrong.
+                </p>
+
+            </div>
+
+
+            <div class="reason reveal">
+
+                <div class="reason-icon">
+                    😂
+                </div>
+
+                <h3>
+                    You Make Life Fun
+                </h3>
+
+                <p>
+                    Ordinary days become stories
+                    when you're around.
+                </p>
+
+            </div>
+
+
+            <div class="reason reveal">
+
+                <div class="reason-icon">
+                    🛡️
+                </div>
+
+                <h3>
+                    You're My Team
+                </h3>
+
+                <p>
+                    Whatever happens,
+                    you're one of the people
+                    I know I can count on.
+                </p>
+
+            </div>
+
+
+            <div class="reason reveal">
+
+                <div class="reason-icon">
+                    🌟
+                </div>
+
+                <h3>
+                    You're Uniquely You
+                </h3>
+
+                <p>
+                    There is literally only one
+                    you—and that's more than enough.
+                </p>
+
+            </div>
+
+
+            <div class="reason reveal">
+
+                <div class="reason-icon">
+                    🧠
+                </div>
+
+                <h3>
+                    You Know Me
+                </h3>
+
+                <p>
+                    Sometimes you understand what I'm
+                    saying before I even finish saying it.
+                </p>
+
+            </div>
+
+
+            <div class="reason reveal">
+
+                <div class="reason-icon">
+                    ♾️
+                </div>
+
+                <h3>
+                    Forever
+                </h3>
+
+                <p>
+                    Different cities, different ages,
+                    different lives...
+                    sister is still sister.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     QUIZ
+     ====================================================== -->
+
+<section id="quiz">
+
+    <div class="section-container">
+
+        <div class="reveal">
+
+            <h2 class="section-title">
+                How Well Do You Know
+                <span>Your Brother?</span> 😎
+            </h2>
+
+            <p class="section-subtitle">
+                Time to test those sibling powers.
+            </p>
+
+        </div>
+
+
+        <div class="quiz-card reveal">
+
+            <div class="progress">
+
+                <div
+                    class="progress-bar"
+                    id="progressBar">
+                </div>
+
+            </div>
+
+            <div id="quizContent">
+
+                <div class="question-number">
+                    Question <span id="qNumber">1</span>/5
+                </div>
+
+                <div
+                    class="question"
+                    id="question">
+                </div>
+
+                <div
+                    class="options"
+                    id="options">
+                </div>
+
+            </div>
+
+
+            <div
+                class="quiz-result"
+                id="quizResult">
+
+                <div class="score-circle">
+
+                    <div
+                        class="score-inner"
+                        id="score">
+                        0/5
+                    </div>
+
+                </div>
+
+                <h2 id="resultTitle">
+                    You did it!
+                </h2>
+
+                <p id="resultText">
+                    Sister level unlocked.
+                </p>
+
+                <br>
+
+                <button
+                    class="btn btn-primary"
+                    onclick="restartQuiz()">
+
+                    🔄 Try Again
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     GIFT
+     ====================================================== -->
+
+<section class="rakhi-section">
+
+    <div class="section-container">
+
+        <div class="gift-area reveal">
+
+            <h2 class="section-title">
+                There's A
+                <span>Gift</span> 🎁
+            </h2>
+
+            <p class="section-subtitle">
+                It's not expensive.
+                It's not fancy.
+                But it comes with unlimited sibling warranty.
+            </p>
+
+
+            <div
+                class="gift-box"
+                id="giftBox"
+                onclick="openGift()">
+
+                <div class="gift-bow">
+
+                    <div class="bow one"></div>
+                    <div class="bow two"></div>
+                    <div class="bow-center"></div>
+
+                </div>
+
+                <div class="gift-lid"></div>
+
+                <div class="gift-body"></div>
+
+            </div>
+
+
+            <p>
+                👆 Tap the gift
+            </p>
+
+
+            <div
+                class="gift-message"
+                id="giftMessage">
+
+                <h2>
+                    🎁 Your Actual Gift
+                </h2>
+
+                <p>
+
+                    My promise to you:
+
+                    <br><br>
+
+                    I'll annoy you.
+
+                    <br>
+
+                    I'll steal your snacks.
+
+                    <br>
+
+                    I'll probably argue with you over
+                    completely unnecessary things.
+
+                    <br><br>
+
+                    But I'll also always be your brother,
+                    your teammate,
+                    and someone who's rooting for you.
+
+                    <br><br>
+
+                    <strong>
+                        That's the unlimited sibling warranty. ❤️
+                    </strong>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     SECRET LETTER
+     ====================================================== -->
+
+<section id="letter">
+
+    <div class="section-container">
+
+        <div class="reveal">
+
+            <h2 class="section-title">
+                One Last
+                <span>Thing...</span> 💌
+            </h2>
+
+            <p class="section-subtitle">
+                There's a letter hidden inside.
+                Click the envelope.
+            </p>
+
+        </div>
+
+
+        <div class="letter-wrap reveal">
+
+            <div
+                class="envelope"
+                id="envelope"
+                onclick="openLetter()">
+
+                <div class="envelope-top"></div>
+
+                <div class="envelope-body">
+
+                    <div class="letter">
+
+                        <h3>
+                            Dear Sis,
+                        </h3>
+
+                        <p>
+
+                            I don't say it enough,
+                            but I'm genuinely lucky to have
+                            you as my sister.
+
+                            <br><br>
+
+                            We've had our arguments,
+                            our stupid moments,
+                            our random laughs,
+                            our secrets and our memories.
+
+                            <br><br>
+
+                            And even though I might not
+                            always show it...
+
+                            <br><br>
+
+                            I appreciate you more than
+                            you probably realize.
+
+                            <br><br>
+
+                            I hope you always chase the
+                            things that make you happy,
+                            keep believing in yourself,
+                            and remember that you'll always
+                            have a brother cheering for you.
+
+                            <br><br>
+
+                            Happy Raksha Bandhan,
+                            sis. 🪷❤️
+
+                            <br><br>
+
+                            No matter how old we get,
+                            I'll always be your annoying
+                            little/big brother.
+
+                            😂
+
+                            <br><br>
+
+                            — <strong>Yagya</strong>
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     FINAL
+     ====================================================== -->
+
+<section class="final">
+
+    <div class="final-content reveal">
+
+        <div style="font-size:70px;">
+            🪷🧿🪷
+        </div>
+
+        <h2>
+            Happy Raksha Bandhan,
+            Sis! ❤️
+        </h2>
+
+        <p>
+
+            If you reached this far,
+            congratulations...
+
+            <br>
+
+            You survived the entire
+            <strong>
+                Brother Appreciation Website™
+            </strong>
+
+            😂
+
+            <br><br>
+
+            But seriously...
+
+            <br>
+
+            Thank you for being my sister.
+
+            <br>
+
+            Some bonds don't need words.
+
+            <br>
+
+            They just need a rakhi. 🪷
+
+        </p>
+
+        <div class="final-sign">
+
+            Made specially for you by<br>
+
+            <span>
+                Yagya ❤️
+            </span>
+
+        </div>
+
+        <br><br>
+
+        <button
+            class="btn btn-primary"
+            onclick="finalSurprise()">
+
+            ✨ One Last Surprise
+
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ======================================================
+     FOOTER
+     ====================================================== -->
+
+<footer>
+
+    Made with ❤️, questionable amounts of CSS,
+    and sibling-level chaos by
+    <strong>Yagya</strong>.
+
+    <br>
+
+    🪷 Happy Raksha Bandhan 🪷
+
+</footer>
+
+
+<!-- ======================================================
+     PHOTO MODAL
+     ====================================================== -->
+
+<div
+    class="modal"
+    id="photoModal"
+    onclick="closePhoto(event)">
+
+    <div class="modal-box">
+
+        <button
+            class="close-modal"
+            onclick="closePhoto()">
+
+            ×
+
+        </button>
+
+        <img
+            id="modalImage"
+            src=""
+            alt="Memory">
+
+    </div>
+
+</div>
+
+
+<!-- ======================================================
+     TOAST
+     ====================================================== -->
+
+<div
+    class="toast"
+    id="toast">
+</div>
+
+
+<!-- ======================================================
+     MUSIC
+     ====================================================== -->
+
+<audio
+    id="music"
+    loop>
+
+    <source
+        src="music/rakhi.mp3"
+        type="audio/mpeg">
+
+</audio>
+
+<button
+    class="music-btn"
+    id="musicBtn"
+    onclick="toggleMusic()">
+
+    🎵
+
+</button>
+
+
+<script>
+
+/* =========================================================
+   VARIABLES
+   ========================================================= */
+
+const music =
+    document.getElementById("music");
+
+const musicBtn =
+    document.getElementById("musicBtn");
+
+let musicPlaying = false;
+
+
+/* =========================================================
+   LOADER
+   ========================================================= */
+
+window.addEventListener("load",()=>{
+
+    setTimeout(()=>{
+
+        document
+            .getElementById("loader")
+            .classList
+            .add("hidden");
+
+    },1800);
+
+});
+
+
+/* =========================================================
+   PARTICLES
+   ========================================================= */
+
+const particleContainer =
+    document.getElementById("particles");
+
+const particleSymbols = [
+    "💖",
+    "✨",
+    "🌸",
+    "🪷",
+    "⭐",
+    "🎀",
+    "🧿",
+    "❤️",
+    "🌷"
+];
+
+function createParticle(){
+
+    const p =
+        document.createElement("div");
+
+    p.className="particle";
+
+    p.innerText =
+        particleSymbols[
+            Math.floor(
+                Math.random() *
+                particleSymbols.length
+            )
+        ];
+
+    p.style.left =
+        Math.random()*100+"%";
+
+    p.style.fontSize =
+        (12+Math.random()*20)+"px";
+
+    p.style.animationDuration =
+        (8+Math.random()*12)+"s";
+
+    p.style.animationDelay =
+        Math.random()*5+"s";
+
+    particleContainer.appendChild(p);
+
+    setTimeout(()=>{
+        p.remove();
+    },22000);
+
+}
+
+setInterval(createParticle,500);
+
+
+/* =========================================================
+   SCROLL REVEAL
+   ========================================================= */
+
+const observer =
+    new IntersectionObserver(
+        entries=>{
+
+            entries.forEach(entry=>{
+
+                if(entry.isIntersecting){
+
+                    entry.target
+                        .classList
+                        .add("visible");
+
+                }
+
+            });
+
+        },
+        {
+            threshold:.12
+        }
+    );
+
+document
+    .querySelectorAll(".reveal")
+    .forEach(el=>observer.observe(el));
+
+
+/* =========================================================
+   START EXPERIENCE
+   ========================================================= */
+
+function startExperience(){
+
+    launchConfetti();
+
+    showToast(
+        "Welcome to your little Raksha Bandhan surprise! 🪷❤️"
+    );
+
+    setTimeout(()=>{
+
+        document
+            .getElementById("rakhi")
+            .scrollIntoView({
+                behavior:"smooth"
+            });
+
+    },700);
+
+}
+
+
+/* =========================================================
+   TOAST
+   ========================================================= */
+
+function showToast(message){
+
+    const toast =
+        document.getElementById("toast");
+
+    toast.innerText=message;
+
+    toast.classList.add("show");
+
+    setTimeout(()=>{
+
+        toast.classList.remove("show");
+
+    },3000);
+
+}
+
+
+/* =========================================================
+   CONFETTI
+   ========================================================= */
+
+function launchConfetti(amount=100){
+
+    const symbols=[
+        "🎉",
+        "💖",
+        "✨",
+        "🌸",
+        "🪷",
+        "🎀",
+        "⭐"
+    ];
+
+    for(let i=0;i<amount;i++){
+
+        const confetti =
+            document.createElement("div");
+
+        confetti.className="confetti";
+
+        confetti.innerText =
+            symbols[
+                Math.floor(
+                    Math.random()*symbols.length
+                )
+            ];
+
+        confetti.style.left =
+            Math.random()*100+"%";
+
+        confetti.style.fontSize =
+            (10+Math.random()*18)+"px";
+
+        confetti.style.animationDuration =
+            (2+Math.random()*3)+"s";
+
+        confetti.style.animationDelay =
+            Math.random()*1.5+"s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(()=>{
+            confetti.remove();
+        },6000);
+
+    }
+
+}
+
+
+/* =========================================================
+   MUSIC
+   ========================================================= */
+
+function toggleMusic(){
+
+    if(!musicPlaying){
+
+        music.play()
+        .then(()=>{
+
+            musicPlaying=true;
+
+            musicBtn.innerText="⏸️";
+
+            musicBtn.classList.add("playing");
+
+            showToast(
+                "Music started 🎵"
+            );
+
+        })
+        .catch(()=>{
+
+            showToast(
+                "Add music/rakhi.mp3 to enable music 🎵"
+            );
+
+        });
+
+    }else{
+
+        music.pause();
+
+        musicPlaying=false;
+
+        musicBtn.innerText="🎵";
+
+        musicBtn.classList.remove("playing");
+
+    }
+
+}
+
+
+/* =========================================================
+   GIFT
+   ========================================================= */
+
+function openGift(){
+
+    const box =
+        document.getElementById("giftBox");
+
+    const message =
+        document.getElementById("giftMessage");
+
+    box.classList.toggle("open");
+
+    if(box.classList.contains("open")){
+
+        setTimeout(()=>{
+
+            message.classList.add("show");
+
+            launchConfetti(70);
+
+            showToast(
+                "Gift unlocked! 🎁❤️"
+            );
+
+        },500);
+
+    }else{
+
+        message.classList.remove("show");
+
+    }
+
+}
+
+
+/* =========================================================
+   LETTER
+   ========================================================= */
+
+function openLetter(){
+
+    const envelope =
+        document.getElementById("envelope");
+
+    envelope.classList.toggle("open");
+
+    if(envelope.classList.contains("open")){
+
+        launchConfetti(45);
+
+        showToast(
+            "A message from your brother 💌"
+        );
+
+    }
+
+}
+
+
+/* =========================================================
+   PHOTO MODAL
+   ========================================================= */
+
+function openPhoto(src){
+
+    const modal =
+        document.getElementById("photoModal");
+
+    const image =
+        document.getElementById("modalImage");
+
+    image.src=src;
+
+    modal.classList.add("show");
+
+}
+
+function closePhoto(event){
+
+    if(
+        !event ||
+        event.target.id==="photoModal" ||
+        event.target.classList.contains("close-modal")
+    ){
+
+        document
+            .getElementById("photoModal")
+            .classList.remove("show");
+
+    }
+
+}
+
+
+/* =========================================================
+   QUIZ DATA
+   ========================================================= */
+
+const quizData=[
+
+    {
+        question:
+            "Who is obviously the cooler sibling? 😎",
+
+        options:[
+            "Me",
+            "You",
+            "Obviously both",
+            "The cat"
+        ],
+
+        answer:0
+    },
+
+    {
+        question:
+            "Who usually starts the sibling arguments?",
+
+        options:[
+            "Me",
+            "You",
+            "Nobody knows",
+            "The cat did it"
+        ],
+
+        answer:1
+    },
+
+    {
+        question:
+            "What is our strongest superpower?",
+
+        options:[
+            "Reading minds",
+            "Teleportation",
+            "Annoying each other",
+            "Flying"
+        ],
+
+        answer:2
+    },
+
+    {
+        question:
+            "What happens if someone messes with my sister?",
+
+        options:[
+            "Nothing",
+            "I disappear",
+            "Sibling protection mode activated",
+            "I call the cat"
+        ],
+
+        answer:2
+    },
+
+    {
+        question:
+            "How long are we siblings?",
+
+        options:[
+            "Until tomorrow",
+            "Until graduation",
+            "Forever",
+            "Until the snacks finish"
+        ],
+
+        answer:2
+    }
+
+];
+
+
+let currentQuestion=0;
+let score=0;
+let answered=false;
+
+
+function loadQuestion(){
+
+    const q =
+        quizData[currentQuestion];
+
+    document
+        .getElementById("qNumber")
+        .innerText =
+        currentQuestion+1;
+
+    document
+        .getElementById("question")
+        .innerText =
+        q.question;
+
+    const options =
+        document.getElementById("options");
+
+    options.innerHTML="";
+
+    q.options.forEach(
+        (option,index)=>{
+
+            const button =
+                document.createElement("button");
+
+            button.className="option";
+
+            button.innerText=
+                option;
+
+            button.onclick=()=>{
+
+                selectAnswer(
+                    index,
+                    button
+                );
+
+            };
+
+            options.appendChild(button);
+
+        }
+    );
+
+    document
+        .getElementById("progressBar")
+        .style.width =
+        (
+            currentQuestion /
+            quizData.length
+        )*100+"%";
+
+    answered=false;
+
+}
+
+
+function selectAnswer(index,button){
+
+    if(answered)return;
+
+    answered=true;
+
+    const correct =
+        quizData[currentQuestion].answer;
+
+    if(index===correct){
+
+        score++;
+
+        button.classList.add("correct");
+
+        showToast(
+            "Correct! Your sibling knowledge is elite. 🏆"
+        );
+
+    }else{
+
+        button.classList.add("wrong");
+
+        document
+            .querySelectorAll(".option")
+            [correct]
+            .classList
+            .add("correct");
+
+        showToast(
+            "Wrong! The cat is judging you. 🐱"
+        );
+
+    }
+
+
+    setTimeout(()=>{
+
+        currentQuestion++;
+
+        if(
+            currentQuestion <
+            quizData.length
+        ){
+
+            loadQuestion();
+
+        }else{
+
+            finishQuiz();
+
+        }
+
+    },1000);
+
+}
+
+
+function finishQuiz(){
+
+    document
+        .getElementById("quizContent")
+        .style.display="none";
+
+    document
+        .getElementById("quizResult")
+        .classList
+        .add("show");
+
+    document
+        .getElementById("score")
+        .innerText =
+        score+"/5";
+
+    let title;
+    let text;
+
+    if(score===5){
+
+        title="🏆 SIBLING MASTER";
+
+        text=
+            "Okay wow. You actually know your brother. Respect. 😂❤️";
+
+    }else if(score>=3){
+
+        title="🌟 SISTER LEVEL UNLOCKED";
+
+        text=
+            "Pretty good! You know me better than most people.";
+
+    }else{
+
+        title="😂 NICE TRY";
+
+        text=
+            "We're clearly going to need more sibling training.";
+
+    }
+
+    document
+        .getElementById("resultTitle")
+        .innerText=title;
+
+    document
+        .getElementById("resultText")
+        .innerText=text;
+
+    launchConfetti(80);
+
+}
+
+
+function restartQuiz(){
+
+    currentQuestion=0;
+
+    score=0;
+
+    document
+        .getElementById("quizContent")
+        .style.display="block";
+
+    document
+        .getElementById("quizResult")
+        .classList
+        .remove("show");
+
+    loadQuestion();
+
+}
+
+
+/* Start quiz */
+
+loadQuestion();
+
+
+/* =========================================================
+   FINAL SURPRISE
+   ========================================================= */
+
+function finalSurprise(){
+
+    launchConfetti(180);
+
+    showToast(
+        "SURPRISE! You're stuck with this brother forever. 😂❤️"
+    );
+
+    const emojis=[
+        "❤️",
+        "🪷",
+        "✨",
+        "🌸",
+        "🎀",
+        "🧿",
+        "💖"
+    ];
+
+    for(let i=0;i<60;i++){
+
+        const heart =
+            document.createElement("div");
+
+        heart.style.position="fixed";
+
+        heart.style.left=
+            Math.random()*100+"%";
+
+        heart.style.top=
+            Math.random()*100+"%";
+
+        heart.style.fontSize=
+            (15+Math.random()*35)+"px";
+
+        heart.style.zIndex="99998";
+
+        heart.style.pointerEvents="none";
+
+        heart.innerText=
+            emojis[
+                Math.floor(
+                    Math.random()*emojis.length
+                )
+            ];
+
+        heart.style.animation=
+            "popIn .5s ease";
+
+        document.body.appendChild(heart);
+
+        setTimeout(()=>{
+            heart.remove();
+        },2000);
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE NAV
+   ========================================================= */
+
+function mobileNav(){
+
+    const links =
+        document.querySelector(".nav-links");
+
+    if(
+        links.style.display==="flex"
+    ){
+
+        links.style.display="none";
+
+    }else{
+
+        links.style.display="flex";
+
+        links.style.position="absolute";
+
+        links.style.top="65px";
+
+        links.style.left="0";
+
+        links.style.right="0";
+
+        links.style.flexDirection="column";
+
+        links.style.background="white";
+
+        links.style.padding="15px";
+
+        links.style.borderRadius="20px";
+
+    }
+
+}
+
+
+/* =========================================================
+   CURSOR HEART TRAIL
+   ========================================================= */
+
+let lastTrail=0;
+
+document.addEventListener(
+    "mousemove",
+    e=>{
+
+        const now=Date.now();
+
+        if(now-lastTrail<100)return;
+
+        lastTrail=now;
+
+        const heart =
+            document.createElement("div");
+
+        heart.className="cursor-heart";
+
+        heart.innerText =
+            Math.random()>.5
+            ? "💖"
+            : "✨";
+
+        heart.style.left=
+            e.clientX+"px";
+
+        heart.style.top=
+            e.clientY+"px";
+
+        document.body.appendChild(heart);
+
+        setTimeout(()=>{
+            heart.remove();
+        },1000);
+
+    }
+);
+
+
+/* =========================================================
+   CAT INTERACTION
+   ========================================================= */
+
+const cat =
+    document.querySelector(".cat");
+
+cat.addEventListener(
+    "click",
+    ()=>{
+
+        launchConfetti(25);
+
+        showToast(
+            "Meow! 🐱 Happy Raksha Bandhan!"
+        );
+
+    }
+);
+
+
+/* =========================================================
+   KEYBOARD EASTER EGGS
+   ========================================================= */
+
+let keyBuffer="";
+
+document.addEventListener(
+    "keydown",
+    e=>{
+
+        keyBuffer +=
+            e.key.toLowerCase();
+
+        if(keyBuffer.length>20){
+
+            keyBuffer =
+                keyBuffer.slice(-20);
+
+        }
+
+        if(
+            keyBuffer.includes("sister")
+        ){
+
+            launchConfetti(120);
+
+            showToast(
+                "SECRET SISTER MODE ACTIVATED 💖"
+            );
+
+            keyBuffer="";
+
+        }
+
+    }
+);
+
+
+/* =========================================================
+   DOUBLE CLICK EASTER EGG
+   ========================================================= */
+
+let clickCount=0;
+
+document.addEventListener(
+    "dblclick",
+    ()=>{
+
+        clickCount++;
+
+        if(clickCount===3){
+
+            launchConfetti(150);
+
+            showToast(
+                "You found the secret celebration mode! 🎉"
+            );
+
+            clickCount=0;
+
+        }
+
+    }
+);
+
+
+/* =========================================================
+   PREVENT MUSIC AUTOPLAY ISSUE
+   ========================================================= */
+
+document.addEventListener(
+    "click",
+    ()=>{
+        /*
+           Music intentionally requires user interaction.
+           This avoids browser autoplay blocking.
+        */
+    },
+    {once:true}
+);
+
+</script>
+
+
+</body>
+</html>
